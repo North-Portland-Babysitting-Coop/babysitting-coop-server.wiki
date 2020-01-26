@@ -1,7 +1,7 @@
 An application to manage users, families, and hours for a babysitting co-op.
 
 # Modals and associations
-* User
+* Adult (proxy of User)
   * Primary authenticate-able unit
   * Contains fields related to website access and preferences, as well as personal, individual-level information
   * Associations:
