@@ -1,12 +1,5 @@
 An application to manage users, families, and hours for a babysitting co-op.
 
-# Apps
-As a Django project, we ought to split this into reasonable apps
-* Family
-  * Contains Adults, Children, Families and Households
-* Babysitting
-  * Contains Babysits, GroupSits, and BabysitTimeBlocks
-
 # Modals and associations
 * Adult (proxy of User)
   * Primary authenticate-able unit
