@@ -5,7 +5,7 @@ An application to manage users, families, and hours for a babysitting co-op.
   * Primary authenticate-able unit
   * Contains fields related to website access and preferences, as well as personal, individual-level information
   * Associations:
-    * Has many Babysits
+    * Has many Babysits (through AdultBabysit)
     * Belongs to a Family
 * Family
   * Owns hours
@@ -28,10 +28,12 @@ An application to manage users, families, and hours for a babysitting co-op.
   * Represents a single User to Child babysit
   * Aggregates BabysitTimeBlock hours calculations
   * Associations:
-    * Has one User
+    * Has many Users (through AdultBabysit)
     * Has one Child
     * Has many BabysitTimeBlocks
     * May belong to a GroupSit
+* AdultBabysit
+    * Junction table joining Adults to their Babysits and vice versa
 * GroupSit
   * Represents a group of related Babysits in which one or more Users babysat one or more Children
   * Aggregates Babysit hours calculations
