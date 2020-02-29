@@ -13,6 +13,7 @@ An application to manage users, families, and hours for a babysitting co-op.
     * Has many Users
     * Has many Children
     * Has many Households
+    * Has many Babysits
 * Household
   * Representation of a location where a babysit may occur
   * Contains fields related to the household environment
@@ -42,5 +43,6 @@ An application to manage users, families, and hours for a babysitting co-op.
 * BabysitTimeBlock (name subject to change)
   * Represents a block of time during a Babysit that is subject to hours calculation rules
   * Handles hours calculations for the time it represents
+     * Hours can be overridden by input value
   * Associations:
     * Has one Babysit
